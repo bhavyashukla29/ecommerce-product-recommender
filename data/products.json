@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook Pro 14-inch",
+    "price": 1999,
+    "category": "Electronics",
+    "description": "Apple MacBook Pro with M3 chip, 16GB RAM, 512GB SSD",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Sony WH-1000XM5 Headphones",
+    "price": 399,
+    "category": "Electronics",
+    "description": "Industry-leading noise canceling wireless headphones",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Nike Air Max 270",
+    "price": 150,
+    "category": "Fashion",
+    "description": "Comfortable running shoes with Max Air cushioning",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Levi's 501 Original Jeans",
+    "price": 89,
+    "category": "Fashion",
+    "description": "Classic straight-fit jeans in authentic denim",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "iPhone 15 Pro",
+    "price": 999,
+    "category": "Electronics",
+    "description": "Apple iPhone 15 Pro with titanium design and Pro camera system",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Dyson V15 Detect Vacuum",
+    "price": 749,
+    "category": "Home & Garden",
+    "description": "Cordless vacuum with laser dust detection technology",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 7,
+    "name": "Instant Pot Duo 7-in-1",
+    "price": 99,
+    "category": "Home & Garden",
+    "description": "Electric pressure cooker with 7 cooking functions",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 8,
+    "name": "Adidas Ultraboost 22",
+    "price": 180,
+    "category": "Fashion",
+    "description": "Responsive running shoes with Boost midsole technology",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 9,
+    "name": "Samsung 55-inch 4K TV",
+    "price": 899,
+    "category": "Electronics",
+    "description": "Crystal UHD Smart TV with HDR and built-in streaming",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 10,
+    "name": "KitchenAid Stand Mixer",
+    "price": 379,
+    "category": "Home & Garden",
+    "description": "Professional-grade stand mixer with 5-quart bowl",
+    "image": "https://images.unsplash.com/photo-1556909114-40d8d4e9c5b8?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 11,
+    "name": "Rolex Submariner",
+    "price": 8150,
+    "category": "Fashion",
+    "description": "Luxury dive watch with automatic movement and water resistance",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 12,
+    "name": "Dell XPS 13 Laptop",
+    "price": 1299,
+    "category": "Electronics",
+    "description": "Ultrabook with Intel i7, 16GB RAM, and 512GB SSD",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 13,
+    "name": "Nespresso Vertuo Coffee Maker",
+    "price": 199,
+    "category": "Home & Garden",
+    "description": "Premium coffee machine with capsule technology",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 14,
+    "name": "Patagonia Down Jacket",
+    "price": 229,
+    "category": "Fashion",
+    "description": "Insulated jacket with recycled down fill",
+    "image": "https://images.unsplash.com/photo-1544966503-7cc4acf74d7a?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 15,
+    "name": "iPad Air 5th Gen",
+    "price": 599,
+    "category": "Electronics",
+    "description": "Apple iPad Air with M1 chip and 10.9-inch display",
+    "image": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 16,
+    "name": "AirPods Pro 2nd Gen",
+    "price": 249,
+    "category": "Electronics",
+    "description": "Apple AirPods Pro with active noise cancellation",
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 17,
+    "name": "All-Clad Stainless Steel Pan Set",
+    "price": 299,
+    "category": "Home & Garden",
+    "description": "Professional cookware set with tri-ply construction",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 18,
+    "name": "Converse Chuck Taylor All Star",
+    "price": 65,
+    "category": "Fashion",
+    "description": "Classic canvas sneakers in various colors",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 19,
+    "name": "Breville Espresso Machine",
+    "price": 599,
+    "category": "Home & Garden",
+    "description": "Professional espresso machine with built-in grinder",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": 20,
+    "name": "Garmin Forerunner 955",
+    "price": 499,
+    "category": "Electronics",
+    "description": "GPS running watch with advanced training metrics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop"
+  }
+]
